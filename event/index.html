@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VISIBLERAY 가시광선 — 행사·공연 포트폴리오</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="협동조합 가시광선 — 행사·공연 포트폴리오">
+<meta property="og:description" content="야외 음악 행사 · 공연 프로그램 · 아트마켓 · 체험 부스 · 축제 홍보">
+<meta property="og:image" content="https://rabo1212.github.io/visibleray/event/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://rabo1212.github.io/visibleray/event/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="협동조합 가시광선 행사·공연 포트폴리오 — 노닐섬, 수요 런치쇼, 플리플라 아트파크, 페스티벌 인 춘천">
+<style>
+@font-face{font-family:Pretendard;src:url(../fonts/Pretendard.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#fff;--ink:#0a0a0a;--sub:#6b6b6b;--line:#e4e4e4;--dsub:#9a9a9a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;word-break:keep-all}
+img,video{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,9vw,120px) max(5vw,18px)}
+.dark{background:#0a0a0a;color:#fff}
+.dark .cap,.dark .lead{color:var(--dsub)}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,52px)}
+h2 .l,h3 .l{font-weight:300}
+.lead{font-size:clamp(16px,1.6vw,18px);color:var(--sub);max-width:680px;margin:18px 0 0}
+.cap{font-size:13px;color:var(--sub);line-height:1.5}
+.k{font-size:14px;font-weight:700;margin:0 0 14px}
+
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;height:48px;padding:0 max(5vw,18px);color:#fff;background:#000}
+.logo{font-weight:800;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.logo span{font-weight:400;margin-left:8px}
+nav{display:flex;gap:clamp(12px,2.4vw,28px);font-size:14px;overflow-x:auto}
+nav a{text-decoration:none;white-space:nowrap;padding:8px 0}
+nav .home{border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:4px 12px;margin:4px 0}
+
+/* hero */
+.hero{background:#000;color:#fff}
+.stage{position:relative;height:calc(100svh - 48px);min-height:420px;overflow:hidden;background:#111}
+@media(orientation:portrait){.stage{height:auto;min-height:0;aspect-ratio:4/3}}
+.stage img{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease,transform 7s linear;transform:scale(1.04)}
+.stage img.on{opacity:1;transform:scale(1)}
+.stage .lbl{position:absolute;left:max(5vw,18px);bottom:18px;font-size:13px;color:#fff;background:rgba(0,0,0,.55);padding:4px 10px;z-index:2}
+.hero .in{padding:clamp(32px,5vw,64px) max(5vw,18px) clamp(40px,6vw,80px)}
+.co{margin:0 0 22px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.co b{font-size:clamp(22px,3vw,36px);font-weight:800;letter-spacing:-.02em}
+.co span{font-size:clamp(13px,1.5vw,17px);font-weight:600;letter-spacing:.14em}
+.hero h1{font-size:clamp(40px,7.2vw,92px);line-height:1.04}
+.hero h1 .l{font-weight:300;display:block}
+.hero .sub{margin:18px 0 0;font-size:clamp(15px,1.6vw,18px);color:#d8d8d8}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.4);margin-top:32px}
+.kpi div{padding:16px 12px 0 0}
+.kpi b{display:block;font-size:clamp(26px,3.6vw,44px);font-weight:300;line-height:1.05;white-space:nowrap}
+.kpi span{font-size:13px;color:#bdbdbd}
+@media(max-width:760px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
+
+/* event block */
+.ev+.ev{margin-top:clamp(88px,11vw,150px);padding-top:clamp(40px,5vw,56px);border-top:1px solid var(--line)}
+.dark .ev+.ev{border-color:#2a2a2a}
+.eh{display:grid;grid-template-columns:72px minmax(0,1fr);gap:8px 20px;align-items:start;margin-bottom:28px}
+.eh .no{font-size:14px;font-weight:700;padding-top:6px}
+.eh h3{font-size:clamp(28px,4.2vw,48px)}
+.eh .meta{grid-column:2;font-size:15px;color:var(--sub)}
+.dark .eh .meta{color:var(--dsub)}
+.mos{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:12px}
+.mos .big{aspect-ratio:3/2}
+.mos .po{background:#f2f2f2;position:relative;overflow:hidden}
+.mos .po img{position:absolute;inset:0}
+.dark .mos .po{background:#161616}
+.mos .po img{object-fit:contain}
+.mos.rev{grid-template-columns:minmax(0,1fr) minmax(0,2.1fr)}
+.mos.rev .po{order:-1}
+.th4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}
+.th4>*{aspect-ratio:3/2;overflow:hidden;background:#f2f2f2}
+.th3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.zoom{cursor:zoom-in;transition:opacity .2s}
+.zoom:hover{opacity:.88}
+.facts{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:32px}
+.facts p{margin:0;font-size:clamp(16px,1.5vw,18px);line-height:1.75}
+.facts dl{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px 14px;margin:0;font-size:15px;border-top:2px solid currentColor;padding-top:16px}
+.facts dt{color:var(--sub)}.dark .facts dt{color:var(--dsub)}
+.facts dd{margin:0}
+.prog{width:100%;border-collapse:collapse;font-size:14px;margin-top:28px}
+.prog th,.prog td{text-align:left;padding:11px 10px 11px 0;border-top:1px solid #2e2e2e;vertical-align:top}
+.prog thead th{font-size:12px;color:var(--dsub);font-weight:600}
+.prog td.n{text-align:right;white-space:nowrap;font-weight:700}
+.prog tfoot td{border-top:2px solid #fff;font-weight:800}
+.prog .t{display:inline-block;font-size:12px;border:1px solid #555;border-radius:99px;padding:1px 8px;margin-right:6px;color:#cfcfcf}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.three>*{aspect-ratio:4/5;overflow:hidden;background:#f2f2f2}
+.wide{aspect-ratio:2280/1040;background:#111;overflow:hidden;margin-top:12px}
+.wide video{object-fit:contain}
+
+/* list */
+.list{width:100%;border-collapse:collapse;margin-top:40px;font-size:15px}
+.list th,.list td{text-align:left;padding:14px 12px 14px 0;border-top:1px solid var(--line);vertical-align:top}
+.list th{width:70px;font-weight:800}
+.list td:nth-child(3){color:var(--sub);font-size:14px}
+.list td:last-child{font-size:14px}
+.list tr:last-child th,.list tr:last-child td{border-bottom:1px solid var(--line)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:48px 0 0;padding:0;list-style:none}
+.steps li{border-left:1px solid #333;padding:0 18px 0 14px}
+.steps b{display:block;font-size:12px;color:var(--dsub);margin-bottom:6px}
+.steps h3{font-size:19px;margin-bottom:8px}
+.steps span{font-size:14px;color:#cfcfcf;line-height:1.55;display:block}
+.now{margin-top:48px;font-size:15px;color:#cfcfcf;border:1px solid #333;padding:16px 18px}
+.now b{color:#fff}
+
+footer .big{font-size:clamp(40px,8vw,112px);font-weight:300;letter-spacing:-.03em;line-height:1}
+footer .big b{font-weight:800}
+.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px;border-top:1px solid #333;padding-top:24px;font-size:15px}
+.contact .cap{display:block;margin-bottom:6px}
+.back{display:inline-block;margin-top:40px;border:1px solid #fff;border-radius:99px;padding:12px 22px;text-decoration:none;font-size:15px}
+.fine{margin-top:56px;font-size:12px;color:#777}
+
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94svh}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+dialog img{width:auto;height:auto;max-width:96vw;max-height:94svh;object-fit:contain}
+.x{position:fixed;top:12px;right:12px;width:44px;height:44px;border:0;background:#fff;color:#000;font-size:22px;cursor:pointer}
+
+@media(max-width:860px){
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 0}
+}
+@media(max-width:700px){
+ nav a:not(.keep){display:none}
+ .eh{grid-template-columns:minmax(0,1fr)}
+ .eh .meta{grid-column:1}
+ .mos,.mos.rev,.facts{grid-template-columns:minmax(0,1fr)}
+ .mos .po{aspect-ratio:4/5}
+ .mos.rev .po{order:0}
+ .th4{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .th3{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .contact{grid-template-columns:minmax(0,1fr)}
+ .list td:nth-child(3){display:none}
+ .prog thead{display:none}
+ .prog td:nth-child(3){display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stage img{transition:none;transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="../">VISIBLERAY<span>가시광선</span></a>
+  <nav aria-label="섹션">
+    <a class="keep" href="#stage">Stage</a><a class="keep" href="#market">Market</a><a href="#promo">Promotion</a><a href="#list">Projects</a><a href="#process">Process</a><a class="home keep" href="../">회사소개</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="stage" id="slides" aria-label="행사 현장 사진">
+    <img src="../e/nn_2.jpg" alt="노닐섬 야간 무대 공연" class="on" data-l="노닐섬 Vol.01 · 약사천 문화공원">
+    <img src="../e/lunch_band.jpg" alt="수요 런치쇼 김오키밴드 공연" data-l="수요 런치쇼 · 강원디자인진흥원">
+    <img src="../e/fp_night.jpg" alt="플리플라 아트파크 저녁 풍경" data-l="플리플라 아트파크 · 춘천예술촌">
+    <img src="../e/lunch_gugak.jpg" alt="수요 런치쇼 국악 세션" data-l="수요 런치쇼 · 최지현 × 국악 세션">
+    <img src="../e/nn_23.jpg" alt="노닐섬 관객" data-l="노닐섬 Vol.01 · 약사천 문화공원">
+    <span class="lbl" id="lbl">노닐섬 Vol.01 · 약사천 문화공원</span>
+  </div>
+  <div class="in">
+    <p class="co"><b>협동조합 가시광선</b><span>VISIBLERAY</span></p>
+    <h1><span class="l">행사 · 공연 포트폴리오</span>무대를 만들고 현장을 운영합니다</h1>
+    <p class="sub">야외 음악 행사 · 공연 프로그램 · 아트마켓 · 체험 부스 · 축제 홍보</p>
+    <div class="kpi">
+      <div><b>491명</b><span>수요 런치쇼 7회 누적 참여</span></div>
+      <div><b>3회</b><span>2026 플리플라 아트파크 (6·8·10월)</span></div>
+      <div><b>2년 연속</b><span>춘천아트페어 기획·운영 (2023·2024)</span></div>
+      <div><b>5–11월</b><span>페스티벌 인 춘천 통합 홍보</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="stage">
+  <div class="wrap">
+    <p class="k">Stage</p>
+    <h2>공연을 기획하고 <span class="l">무대를 운영합니다</span></h2>
+    <p class="lead">출연진 섭외와 계약부터 무대·음향, 관객 동선, 홍보물과 현장 기록까지. 야외 수변공원부터 전시장 로비까지 공간에 맞춘 공연을 만듭니다.</p>
+
+    <article class="ev" style="margin-top:56px">
+      <div class="eh"><span class="no">01</span><h3>〈노닐섬 : 우리, 잔잔할까요?〉 <span class="l">Vol.01</span></h3><p class="meta">춘천문화재단 · 약사천 문화공원 · 2026. 6. 20.(토) 19:00–21:00</p></div>
+      <div class="mos">
+        <div class="big"><img class="zoom" src="../e/nn_2.jpg" alt="노닐섬 무대 공연" loading="lazy"></div>
+        <div class="po"><img class="zoom" src="../i/nonil_p.jpg" alt="노닐섬 포스터" loading="lazy"></div>
+      </div>
+      <div class="th4">
+        <div><img class="zoom" src="../e/nn_23.jpg" alt="노닐섬 관객석" loading="lazy"></div>
+        <div><img class="zoom" src="../i/nn_soie.jpg" alt="가수 소이 공연" loading="lazy"></div>
+        <div><img class="zoom" src="../e/nn_33.jpg" alt="노닐섬 무대 전경" loading="lazy"></div>
+        <div><img class="zoom" src="../e/nn_39.jpg" alt="수변공원 야간 풍경" loading="lazy"></div>
+      </div>
+      <div class="facts">
+        <p>도심 하천 옆 수변공원에서 여름밤에 듣는 야외 음악회. 행사 콘셉트와 출연진 구성부터 키비주얼, 현장 운영과 기록까지 가시광선이 직접 기획해 성사시킨 지역 공연예술 행사입니다.</p>
+        <dl><dt>발주</dt><dd>춘천문화재단</dd><dt>장소</dt><dd>춘천 약사천 문화공원</dd><dt>역할</dt><dd>행사 기획·운영, 출연진 섭외, 키비주얼, 현장 사진·영상 기록</dd></dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band dark">
+  <div class="wrap">
+    <article class="ev">
+      <div class="eh"><span class="no">02</span><h3>수요 런치쇼 <span class="l">2026 디자인 문화 체험 프로그램</span></h3><p class="meta">강원디자인진흥원 · 《틀 없는 확장》 전시 연계 · 2026. 9. 16.–10. 21. · 7회</p></div>
+      <div class="mos rev">
+        <div class="po"><img class="zoom" src="../e/lunch_p.jpg" alt="수요 런치쇼 홍보 배너" loading="lazy"></div>
+        <div class="big"><img class="zoom" src="../e/lunch_band.jpg" alt="김오키밴드 공연" loading="lazy"></div>
+      </div>
+      <div class="th4">
+        <div><img class="zoom" src="../e/lunch_kb.jpg" alt="최지현 보컬·건반 공연" loading="lazy"></div>
+        <div><img class="zoom" src="../e/lunch_sax.jpg" alt="색소폰 연주" loading="lazy"></div>
+        <div><img class="zoom" src="../e/lunch_clap.jpg" alt="관객 호응" loading="lazy"></div>
+        <div><img class="zoom" src="../e/lunch_nfc2.jpg" alt="NFC 키링 아트클래스" loading="lazy"></div>
+      </div>
+      <div class="facts">
+        <p>전시를 보러 온 시민이 점심시간에 공연과 클래스를 즐기도록 설계한 프로그램. 회차별 아티스트 섭외와 출연 계약, 카드뉴스·배너 홍보, 런치 박스 제공과 현장 운영, 사진 기록과 결과 보고까지 맡았습니다.</p>
+        <dl><dt>발주</dt><dd>강원디자인진흥원</dd><dt>구성</dt><dd>런치 콘서트 2회 · 아트클래스 2회 · 주말 체험 2회 · 클로징 강연 1회</dd><dt>참여</dt><dd>총 491명</dd></dl>
+      </div>
+      <table class="prog">
+        <thead><tr><th>일자</th><th>프로그램</th><th>출연·진행</th><th style="text-align:right">참여</th></tr></thead>
+        <tbody>
+          <tr><td>9. 16.(수)</td><td><span class="t">공연</span>수요 런치 콘서트</td><td>최지현 × 국악 세션</td><td class="n">52명</td></tr>
+          <tr><td>9. 19.–20.</td><td><span class="t">체험</span>주말 런치 클래스 「나만의 키링·키캡 만들기」</td><td>자체 운영 · 강원대학교</td><td class="n">300명</td></tr>
+          <tr><td>9. 30.(수)</td><td><span class="t">클래스</span>「나만의 랩이 담긴 NFC 키링 굿즈 만들기」</td><td>임유정 작가</td><td class="n">16명</td></tr>
+          <tr><td>10. 7.(수)</td><td><span class="t">공연</span>수요 런치 콘서트</td><td>김오키밴드</td><td class="n">73명</td></tr>
+          <tr><td>10. 14.(수)</td><td><span class="t">클래스</span>「디바이스 기반 작품 제작 체험」</td><td>이해련 작가</td><td class="n">17명</td></tr>
+          <tr><td>10. 21.(수)</td><td><span class="t">강연</span>클로징 강연 「무엇이든 예술이 될 수 있을까?」</td><td>이정우 에디터</td><td class="n">33명</td></tr>
+        </tbody>
+        <tfoot><tr><td colspan="3">합계 7회</td><td class="n">491명</td></tr></tfoot>
+      </table>
+    </article>
+
+    <article class="ev">
+      <div class="eh"><span class="no">03</span><h3>나만의 키링·키캡 만들기 <span class="l">체험 부스</span></h3><p class="meta">강원디자인진흥원 · 강원대학교 메이커페스티벌 · 2026. 9. 19.–20. 10:00–16:00</p></div>
+      <div class="mos">
+        <div class="big"><img class="zoom" src="../e/key_tent.jpg" alt="체험 부스 운영 전경" loading="lazy"></div>
+        <div class="po"><img class="zoom" src="../e/key_p.jpg" alt="키링·키캡 만들기 안내 배너" loading="lazy"></div>
+      </div>
+      <div class="th4 th3">
+        <div><img class="zoom" src="../e/key_hands.jpg" alt="키캡 재료" loading="lazy"></div>
+        <div><img class="zoom" src="../e/key_booth.jpg" alt="부스 참여 현장" loading="lazy"></div>
+        <div><img class="zoom" src="../e/key_hands2.jpg" alt="키링 제작" loading="lazy"></div>
+      </div>
+      <div class="facts">
+        <p>키캡에 나만의 이미지와 문구를 담아 키링을 완성하는 5분 체험. 전기 사용을 최소화한 재료 구성, 정각마다 15명씩 받는 회차 예약 운영으로 이틀간 300명이 참여했습니다.</p>
+        <dl><dt>발주</dt><dd>강원디자인진흥원</dd><dt>참여</dt><dd>300명 (일 150명)</dd><dt>역할</dt><dd>체험 기획, 재료 구성, 예약 운영, 부스 디자인·운영</dd></dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="market">
+  <div class="wrap">
+    <p class="k">Market</p>
+    <h2>시민이 머무는 <span class="l">아트마켓을 만듭니다</span></h2>
+    <p class="lead">작가가 직접 판매하고, 가족이 함께 놀고, 셀러끼리 이어지는 마켓. 시즌마다 다른 콘셉트로 공간과 프로그램을 새로 짭니다.</p>
+
+    <article class="ev" style="margin-top:56px">
+      <div class="eh"><span class="no">04</span><h3>플리플라 아트파크 <span class="l">FLEEFLA ART PARK</span></h3><p class="meta">춘천문화재단 · 춘천예술촌 · 2025 첫 개최 · 2026 6·8·10월 3회</p></div>
+      <div class="three">
+        <div><img class="zoom" src="../e/fp_jun.jpg" alt="2026 6월 포스터 — 가족과 함께하는 주말 예술 플리마켓" loading="lazy" style="object-fit:contain;background:#fff"></div>
+        <div><img class="zoom" src="../e/fp_aug.jpg" alt="2026 8월 포스터 — 물놀이와 함께하는 주말 예술 플리마켓" loading="lazy" style="object-fit:contain;background:#fff"></div>
+        <div><img class="zoom" src="../e/fp_oct.jpg" alt="2026 10월 포스터 — 춘천예술촌 × KT&G 상상마당 춘천" loading="lazy" style="object-fit:contain;background:#fff"></div>
+      </div>
+      <div class="th4">
+        <div><img class="zoom" src="../e/fp_pool.jpg" alt="잔디마당 워터파크" loading="lazy"></div>
+        <div><img class="zoom" src="../e/fp_night.jpg" alt="8월 저녁 마켓" loading="lazy"></div>
+        <div><img class="zoom" src="../e/fp_sing.jpg" alt="어쿠스틱 공연" loading="lazy"></div>
+        <div><img class="zoom" src="../e/fp_court.jpg" alt="10월 마켓 전경" loading="lazy"></div>
+        <div><img class="zoom" src="../e/fp_booth.jpg" alt="셀러 부스" loading="lazy"></div>
+        <div><img class="zoom" src="../e/fp_browse.jpg" alt="작품을 고르는 관람객" loading="lazy"></div>
+        <div><img class="zoom" src="../e/fp_craft.jpg" alt="작가 판매 테이블" loading="lazy"></div>
+        <div><img class="zoom" src="../e/fp_paint.jpg" alt="드로잉 체험" loading="lazy"></div>
+      </div>
+      <div class="facts">
+        <p>춘천예술촌 잔디마당을 예술가의 시장으로 바꾼 아트 플리마켓. 6월은 가족 주말 마켓, 8월은 워터파크와 저녁 마켓에 셀러 네트워킹 「셀러들의 밤」, 10월은 KT&amp;G 상상마당 춘천과 함께 열었습니다. 셀러 모집과 정산, 체험 프로그램, 공간 연출과 홍보물을 모두 맡습니다.</p>
+        <dl><dt>발주</dt><dd>춘천문화재단</dd><dt>2026</dt><dd>6. 27.–28. · 8. 29. · 10. 24.</dd><dt>역할</dt><dd>마켓 기획·운영, 셀러 모집·정산, 체험 프로그램(스탬프 투어·워터파크·키링 체험), 키비주얼·현장 사인물</dd></dl>
+      </div>
+    </article>
+
+    <article class="ev">
+      <div class="eh"><span class="no">05</span><h3>춘천아트페어 <span class="l">2023 · 2024</span></h3><p class="meta">2023 제1회 춘천아트페어 단독 기획·운영 · 2024 춘천아트페어 아르로드 공동주관</p></div>
+      <div class="mos">
+        <div class="big"><img class="zoom" src="../i/ex_artroad_5.jpg" alt="2024 춘천아트페어 아르로드 전시장" loading="lazy"></div>
+        <div class="po"><img class="zoom" src="../i/artroad_p.jpg" alt="2024 춘천아트페어 아르로드 포스터" loading="lazy"></div>
+      </div>
+      <div class="th4 th3">
+        <div><img class="zoom" src="../i/ex_artroad_6.jpg" alt="아트페어 부스" loading="lazy"></div>
+        <div><img class="zoom" src="../i/ex_artroad_8.jpg" alt="아트페어 관람" loading="lazy"></div>
+        <div><img class="zoom" src="../i/ex_artroad_7.jpg" alt="아트페어 외부 배너" loading="lazy"></div>
+      </div>
+      <div class="facts">
+        <p>지역 작가의 작품을 시민이 직접 만나고 구매하는 아트페어. 부스 구성과 공간 설치, 키비주얼과 운영을 맡아 춘천에서 아트페어를 2년 연속 열었습니다.</p>
+        <dl><dt>협력</dt><dd>춘천미술협회</dd><dt>역할</dt><dd>페어 기획·디자인, 부스·공간 설치, 현장 운영</dd></dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band dark" id="promo">
+  <div class="wrap">
+    <p class="k">Promotion</p>
+    <h2>축제를 하나로 묶는 <span class="l">통합 홍보</span></h2>
+    <article class="ev" style="margin-top:48px">
+      <div class="eh"><span class="no">06</span><h3>FESTIVAL IN CHUNCHEON <span class="l">페스티벌 인 춘천</span></h3><p class="meta">춘천문화재단 2026 축제행사지원사업 통합 홍보 · 5–11월</p></div>
+      <div class="mos rev">
+        <div class="po"><img class="zoom" src="../e/fic_p.jpg" alt="페스티벌 인 춘천 통합 포스터" loading="lazy"></div>
+        <div class="big"><img class="zoom" src="../e/fic_sep.jpg" alt="9월 포스터" loading="lazy" style="object-fit:contain;background:#161616"></div>
+      </div>
+      <div class="wide"><video data-src="../e/fic_mp.mp4" poster="../e/fic_mp.jpg" muted loop playsinline aria-label="8–11월 무빙 포스터"></video></div>
+      <div class="th4">
+        <div><img class="zoom" src="../e/fic_cup.jpg" alt="컵홀더 디자인" loading="lazy" style="object-fit:contain;background:#fff"></div>
+        <div><img class="zoom" src="../e/fic_deliv.jpg" alt="카페 컵홀더 배포" loading="lazy"></div>
+        <div><img class="zoom" src="../e/fic_cups.jpg" alt="컵홀더 납품" loading="lazy"></div>
+        <div><img class="zoom" src="../e/fic_print.jpg" alt="포스터 인쇄물" loading="lazy"></div>
+      </div>
+      <div class="facts">
+        <p>춘천에서 5월부터 11월까지 열리는 지원사업 축제들을 하나의 그래픽 시스템으로 묶었습니다. 축제마다 고유한 실루엣을 만들고, 매달 열리는 축제를 흰색으로 밝혀 주는 월별 포스터와 무빙 포스터를 제작했습니다. 지역 카페 컵홀더와 인스타그램 광고로 시민의 일상 동선에 축제 소식을 배포했습니다.</p>
+        <dl><dt>발주</dt><dd>춘천문화재단</dd><dt>제작</dt><dd>통합 포스터 · 월별 포스터 · 무빙 포스터 · 카드뉴스 · 컵홀더</dd><dt>홍보</dt><dd>인스타그램 유료 광고, SNS 게시, 지역 카페 오프라인 배포</dd></dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="list">
+  <div class="wrap">
+    <p class="k">Projects</p>
+    <h2>행사·공연 <span class="l">실적</span></h2>
+    <table class="list">
+      <tr><th>2026</th><td>《안개 속 풍류》 퓨전국악 공연 무대영상 <span class="cap">(12. 30. 공연 · 제작 중)</span></td><td>케이락컴퍼니 · KT&amp;G 상상마당 춘천</td><td>음악 분석 기반 AI 무대영상</td></tr>
+      <tr><th>2026</th><td>공지천 호수정원 페스타 통합 키비주얼</td><td>재즈 · 호수정원 · 커피 페스타</td><td>키비주얼, 재즈 페스타 심볼, 모션</td></tr>
+      <tr><th>2026</th><td>수요 런치쇼 (7회 · 491명)</td><td>강원디자인진흥원</td><td>공연·클래스 기획·운영</td></tr>
+      <tr><th>2026</th><td>강원대학교 메이커페스티벌 키링·키캡 체험 부스</td><td>강원디자인진흥원</td><td>체험 기획·운영</td></tr>
+      <tr><th>2026</th><td>페스티벌 인 춘천 통합 홍보</td><td>춘천문화재단</td><td>포스터·무빙 포스터·컵홀더·SNS 광고</td></tr>
+      <tr><th>2026</th><td>플리플라 아트파크 (6·8·10월)</td><td>춘천문화재단 · 춘천예술촌</td><td>아트마켓 기획·운영, 홍보물</td></tr>
+      <tr><th>2026</th><td>〈노닐섬 : 우리, 잔잔할까요?〉 Vol.01</td><td>춘천문화재단</td><td>야외 음악 행사 기획·운영</td></tr>
+      <tr><th>2025</th><td>강원 아트페어 포토존 디자인·제작</td><td>한국미술협회 강원</td><td>포토존 디자인·제작</td></tr>
+      <tr><th>2025</th><td>플리플라 아트파크 첫 개최</td><td>춘천문화재단 · 춘천예술촌</td><td>아트마켓 기획·운영</td></tr>
+      <tr><th>2024</th><td>2024 춘천아트페어 아르로드</td><td>춘천미술협회</td><td>공동주관, 기획·디자인·설치</td></tr>
+      <tr><th>2023</th><td>제1회 춘천아트페어</td><td>—</td><td>단독 기획·운영</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="band dark" id="process">
+  <div class="wrap">
+    <p class="k">Process</p>
+    <h2>기획부터 결과 보고까지 <span class="l">한 팀이 맡습니다</span></h2>
+    <ol class="steps">
+      <li><b>01</b><h3>기획·제안</h3><span>공간 답사, 콘셉트와 프로그램 구성, 예산 설계</span></li>
+      <li><b>02</b><h3>섭외·계약</h3><span>아티스트 출연 계약, 셀러·작가 모집과 정산 설계</span></li>
+      <li><b>03</b><h3>디자인·홍보</h3><span>키비주얼, 포스터·무빙 포스터, 카드뉴스, 사인물</span></li>
+      <li><b>04</b><h3>현장 운영</h3><span>무대·부스 설치, 관객 동선, 예약·접수, 안전</span></li>
+      <li><b>05</b><h3>기록·보고</h3><span>사진·영상 기록, 사진대장과 결과보고서 제출</span></li>
+    </ol>
+    <p class="now"><b>제작 중</b> — 퓨전국악 공연 《안개 속 풍류》 무대영상 · 케이락컴퍼니 · 2026. 12. 30. KT&amp;G 상상마당 춘천 · 곡의 흐름에 맞춰 3면 LED에 상영하는 AI 무대영상</p>
+  </div>
+</section>
+
+<footer class="band dark" id="contact" style="border-top:1px solid #222">
+  <div class="wrap">
+    <p class="big"><b>Let's visualize</b><br>together.</p>
+    <div class="contact">
+      <div><span class="cap">Website</span><a href="https://www.visibleray.co.kr">www.visibleray.co.kr</a></div>
+      <div><span class="cap">Office</span>강원특별자치도 춘천시 후석로420번길 7, 6층 619호</div>
+      <div><span class="cap">Contact</span>협동조합 가시광선<br><a href="tel:01094801644">010-9480-1644</a><br><a href="mailto:visibleray.corp@gmail.com">visibleray.corp@gmail.com</a></div>
+    </div>
+    <a class="back" href="../">회사소개 전체 보기 →</a>
+    <p class="fine">© 협동조합 가시광선 VISIBLERAY</p>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-label="사진 크게 보기"><button class="x" type="button" aria-label="닫기">×</button><img id="dImg" alt=""></dialog>
+
+<script>
+{
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* hero slides */
+const sl=[...document.querySelectorAll('#slides img')],lbl=document.getElementById('lbl');let i=0;
+if(!still&&sl.length>1)setInterval(()=>{sl[i].classList.remove('on');i=(i+1)%sl.length;sl[i].classList.add('on');lbl.textContent=sl[i].dataset.l},4200);
+/* lightbox */
+const dlg=document.getElementById('dlg'),dImg=document.getElementById('dImg');
+document.addEventListener('click',e=>{const z=e.target.closest('.zoom');if(!z)return;dImg.src=z.currentSrc||z.src;dImg.alt=z.alt;try{dlg.showModal()}catch(_){dlg.setAttribute('open','')}});
+dlg.addEventListener('click',e=>{if(e.target!==dImg)dlg.close()});
+/* lazy video */
+const vio=new IntersectionObserver(es=>es.forEach(en=>{const v=en.target;if(en.isIntersecting){if(!v.src&&v.dataset.src)v.src=v.dataset.src;if(!still)v.play().catch(()=>{})}else v.pause()}),{rootMargin:'200px 0px'});
+document.querySelectorAll('video[data-src]').forEach(v=>vio.observe(v));
+}
+</script>
+</body>
+</html>
