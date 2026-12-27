@@ -2,7 +2,7 @@
 // 관리자 페이지(브라우저)와 로컬 점검 스크립트(node)가 같이 쓴다.
 
 export const SITE = 'https://www.visibleray.co.kr/';
-export const CSS_VER = '2';
+export const CSS_VER = '3';
 
 export const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
@@ -57,7 +57,7 @@ export function renderDetail(ev, o = {}) {
   const facts = (ev.facts || []).filter(f => f && f[0] && f[1]);
   const dl = facts.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('');
   const pics = s => (s.pics || []).filter(p => p && p[0]).length
-    ? `<div class="pics${s.po ? ' po' : ''}">` + s.pics.filter(p => p && p[0]).map(([k, a]) => `<img src="${esc(img(k))}" alt="${esc(a || '')}" data-lb="${esc(img(k))}" loading="lazy">`).join('') + '</div>' : '';
+    ? `<div class="pics${s.po ? ' po' : ''}${s.po && s.pics.filter(p => p && p[0]).length === 1 ? ' one' : ''}">` + s.pics.filter(p => p && p[0]).map(([k, a]) => `<img src="${esc(img(k))}" alt="${esc(a || '')}" data-lb="${esc(img(k))}" loading="lazy">`).join('') + '</div>' : '';
   const secs = (ev.secs || []).filter(s => s.title || s.body).map(s => `<section class="sec"><h2>${s.tag ? `<small>${esc(s.tag)}</small>` : ''}${esc(s.title)}</h2><div class="b">${md(s.body)}${pics(s)}</div></section>`).join('\n ');
   const vid = ev.video ? `<video class="wide" src="${root}${esc(ev.video)}"${ev.videoPoster ? ` poster="${root}${esc(ev.videoPoster)}"` : ''} muted loop playsinline autoplay controls></video>` : '';
   const pn = o.prev && o.next && o.prev.slug !== ev.slug

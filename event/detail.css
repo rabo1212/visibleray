@@ -81,3 +81,10 @@ dialog::backdrop{background:rgba(0,0,0,.92)}
  .cover{height:56svh}
  th:nth-child(3),td:nth-child(3){display:none}
 }
+
+.sec .b .pics.one{display:block}
+.sec .b .pics.one img{width:min(100%,320px);height:auto;aspect-ratio:auto;border:1px solid var(--line)}
+.pn{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pn a:first-child{padding-right:16px}
+.pn b{overflow-wrap:anywhere}
+.pn a{white-space:normal}
